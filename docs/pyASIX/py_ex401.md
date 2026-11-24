@@ -2,7 +2,7 @@
 
 ## Exercici 1: Cercador d'Usuaris del Sistema
 
-Crea un diccionari anomenat usuaris on **les claus siguin noms d'usuari** ("`root`", "`marta`", "`invitat`") i **els valors siguin el seu UID** (un número enter: `0`, `1001`, `1002`).
+Crea un diccionari anomenat usuaris on **les claus siguin noms d'usuari** ("`root`", "`marta`", "`convidat`") i **els valors siguin el seu UID** (un número enter: `0`, `1001`, `1002`).
 
 1. Demana per pantalla un nom d'usuari amb `#!py input()`.
 
@@ -30,6 +30,8 @@ Fes un script que:
 1. Afegeixi un nou usuari "`jordi`" amb un consum de `32.4` GB.
 
 1. Modifiqui el consum de "`anna`" a `51.5` GB.
+
+1. Modifiqui el consum de "`marc`" incrementant-lo en `2.3` GB.
 
 1. Recorri el diccionari amb `#!py .items()`: per a cada usuari amb un consum superior a 50 GB, ha de mostrar un avís de "_`EXCÉS DE QUOTA: [nom] ({gb} GB)`_".
 

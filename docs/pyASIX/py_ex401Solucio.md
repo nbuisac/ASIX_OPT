@@ -2,7 +2,7 @@
 
 ## Exercici 1: Cercador d'Usuaris del Sistema
 
-Crea un diccionari anomenat usuaris on **les claus siguin noms d'usuari** ("`root`", "`marta`", "`invitat`") i **els valors siguin el seu UID** (un número enter: `0`, `1001`, `1002`).
+Crea un diccionari anomenat usuaris on **les claus siguin noms d'usuari** ("`root`", "`marta`", "`convidat`") i **els valors siguin el seu UID** (un número enter: `0`, `1001`, `1002`).
 
 1. Demana per pantalla un nom d'usuari amb `#!py input()`.
 
@@ -19,7 +19,7 @@ Crea un diccionari anomenat usuaris on **les claus siguin noms d'usuari** ("`roo
     usuaris = {
         "root": 0,
         "marta": 1001,
-        "invitat": 1002
+        "convidat": 1002
     }
 
     nom = input("Introdueix el nom d'usuari a consultar: ")
@@ -50,6 +50,8 @@ Fes un script que:
 
 1. Modifiqui el consum de "`anna`" a `51.5` GB.
 
+1. Modifiqui el consum de "`marc`" incrementant-lo en `2.3` GB.
+
 1. Recorri el diccionari amb `#!py .items()`: per a cada usuari amb un consum superior a 50 GB, ha de mostrar un avís de "_`EXCÉS DE QUOTA: [nom] ({gb} GB)`_".
 
 ???example "Posssible Solució"
@@ -69,7 +71,12 @@ Fes un script que:
     # 2. Modifiquem un usuari
     consum_disc["anna"] = 51.5
 
-    # 3. Comprovem quotes
+    # 3. Incrementem un usuari
+    consum_disc["marc"] = consum_disc["marc"] + 2.3
+    # o bé 
+    # consum_disc["marc"] += 2.3
+
+    # 4. Comprovem quotes
     print("=== AUDITORIA DE QUOTES DE DISC ===")
     for nom, gb in consum_disc.items():
         if gb > 50.0:
