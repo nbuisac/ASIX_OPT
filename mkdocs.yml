@@ -294,6 +294,7 @@ nav:
       - "Programació Mòdul Optatiu" : 'programacioOPT.md'
       - "Programació Mòdul Sostenibilitat" : 'programacioSOST.md'
     - "Altres" :
+        - "GitHub (DAMW)" : 'altres/IntroduccioGit/index.md'
         - "GitHub" : 'altres/github.md'
         - "Diferents entorns de Python" : 'altres/venv.md'
         - "Instal·lació de paquets" : 'altres/pip.md'
